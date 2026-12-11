@@ -2,8 +2,6 @@
 
 Final project for ECS303 Web Technologies. This is our NewsTech news app rebuilt in CodeIgniter 4, with a REST API and jQuery.
 
-**Team members:**
-- B S Jeevan - 24UG00345
 - Uday Kiran - 24UG00387
 
 **Course:** ECS303 Web Technologies (Sem V), Chanakya University
